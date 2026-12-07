@@ -1,15 +1,17 @@
-name: "Feature request"
-description: "Suggest an improvement or a new feature"
+name: "Đề xuất tính năng"
+description: "Đề xuất một cải tiến hoặc tính năng mới"
 title: "feat: "
 labels: ["enhancement"]
 body:
   - type: textarea
     id: what-to-add
     attributes:
-      label: "What do you want to add?"
+      label: "Bạn muốn thêm gì?"
+      placeholder: "Mô tả tính năng bạn muốn thêm"
     validations:
       required: true
   - type: textarea
     id: why-useful
     attributes:
-      label: "Why is it useful?"
+      label: "Vì sao nó hữu ích?"
+      placeholder: "Giải thích lợi ích của tính năng này"
