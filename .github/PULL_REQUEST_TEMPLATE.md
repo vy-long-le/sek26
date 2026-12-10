@@ -1,17 +1,24 @@
-## Thay đổi
+## Summary
+<!-- Thay đổi gì và để làm gì? -->
 
-<!-- Mô tả ngắn gọn những gì bạn đã thay đổi. -->
+## Changes
+- 
+- 
 
-## Lý do
+## Screenshot
+<!-- Ảnh Before / After nếu có thay đổi giao diện. Nếu không: N/A -->
 
-<!-- Giải thích lý do cần thay đổi này. -->
+## Related Issue
+<!-- Fixes #12, Closes #12 hoặc Resolves #12. Chỉ tự đóng Issue khi PR nhắm vào nhánh mặc định. -->
+Fixes #
 
-## Cách tôi đã kiểm tra (kiểm tra thủ công là đủ)
+## Testing
+- [ ] Input hợp lệ: 
+- [ ] Input rỗng / trường hợp biên: 
+- Kết quả: 
 
-<!-- Nêu cách bạn kiểm tra; kiểm tra thủ công cũng được. -->
-
-## Issue liên quan
-
-<!-- Ghi số Issue liên quan nếu có. -->
-
-Closes #
+## Checklist
+- [ ] Tên nhánh đúng quy ước `<type>/<mô-tả-ngắn>` (`feature/`, `fix/`, `docs/`, `chore/`)
+- [ ] Commit theo Conventional Commits (`feat:`, `fix:`, `docs:`, `chore:`)
+- [ ] Không commit file tạm, build hoặc bí mật (`.env`, `node_modules/`, `dist/`)
+- [ ] Đã tự chạy thử, hoặc ghi rõ cách kiểm tra thủ công ở mục Testing

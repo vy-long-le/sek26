@@ -1,17 +1,36 @@
-name: "Đề xuất tính năng"
-description: "Đề xuất một cải tiến hoặc tính năng mới"
+name: Feature request
+description: Đề xuất tính năng mới hoặc cải tiến
 title: "feat: "
-labels: ["enhancement"]
+labels: ["feature"]
 body:
   - type: textarea
-    id: what-to-add
+    id: description
     attributes:
-      label: "Bạn muốn thêm gì?"
-      placeholder: "Mô tả tính năng bạn muốn thêm"
+      label: Description
+      description: Bối cảnh, mục đích và phạm vi. Làm gì, để làm gì?
     validations:
       required: true
+
   - type: textarea
-    id: why-useful
+    id: acceptance
     attributes:
-      label: "Vì sao nó hữu ích?"
-      placeholder: "Giải thích lợi ích của tính năng này"
+      label: Acceptance Criteria
+      description: Điều kiện để xác nhận hoàn thành. Mỗi dòng một điều kiện kiểm tra được.
+      placeholder: |
+        - [ ] Tìm theo từ khóa
+        - [ ] Không phân biệt hoa/thường
+        - [ ] Hoạt động trên mobile
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes (optional)
+      description: Gợi ý kỹ thuật, ràng buộc, liên kết liên quan.
+
+  - type: input
+    id: area
+    attributes:
+      label: Area (optional)
+      description: Thành phần hoặc tính năng bị ảnh hưởng.

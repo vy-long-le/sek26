@@ -1,22 +1,41 @@
-name: "Báo lỗi"
-description: "Báo cáo một thứ đang bị hỏng"
+name: Bug report
+description: Báo một hành vi sai cần sửa
 title: "fix: "
 labels: ["bug"]
 body:
   - type: textarea
-    id: what-happened
+    id: description
     attributes:
-      label: "Chuyện gì đã xảy ra?"
-      placeholder: "Mô tả ngắn gọn lỗi bạn thấy"
+      label: Description
+      description: Chuyện gì đã xảy ra, và hành vi đúng mong muốn là gì?
     validations:
       required: true
+
   - type: textarea
     id: steps
     attributes:
-      label: "Các bước tái hiện lỗi"
-      placeholder: "Ghi các bước để gặp lại lỗi"
-  - type: textarea
-    id: expected-result
+      label: Steps to reproduce
+      placeholder: |
+        1. Mở trang '...'
+        2. Bấm vào '...'
+        3. Thấy lỗi xảy ra
+    validations:
+      required: true
+
+  - type: input
+    id: area
     attributes:
-      label: "Kết quả mong đợi"
-      placeholder: "Mô tả kết quả bạn mong đợi"
+      label: Area (optional)
+      description: Thành phần hoặc tính năng bị ảnh hưởng, ví dụ login, search, API.
+
+  - type: input
+    id: environment
+    attributes:
+      label: Environment (optional)
+      description: Hệ điều hành, trình duyệt, nhánh đang chạy.
+
+  - type: upload
+    id: screenshots
+    attributes:
+      label: Screenshots / logs
+      description: Đính kèm ảnh hoặc log nếu có.
