@@ -1,7 +1,7 @@
 # Người được tự động yêu cầu review. Bỏ dấu # và thay bằng username GitHub thật
 # (người đó phải có quyền write với repo, nếu không GitHub báo lỗi cho dòng này).
 
-# * @your-username
+* @vy-long-le
 
 # Theo thư mục (tùy chọn):
 # /docs/ @doc-owner
